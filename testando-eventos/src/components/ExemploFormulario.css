@@ -1,0 +1,36 @@
+form{
+    width: 300px;
+    padding: 20px;
+    background-color: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    margin: 50px auto;
+    box-shadow: 0px 5px 10px rgba(55, 54, 54, 0.723);
+    gap: 10px;
+}
+
+label{
+    font-weight: bold;
+}
+
+input {
+    padding: 1px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    outline: none;
+
+}
+
+button{
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(32, 173, 173);
+}
+
+button:hover{
+    background-color: rgba(60, 127, 127, 0.647);
+}
